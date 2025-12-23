@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Brown Brew | Coffee Shop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+    --brown:#3e2c23;
+    --dark:#2a1c15;
+    --cream:#e6d3b1;
+    --soft:#f5efe6;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:var(--soft);
+    color:var(--brown);
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:15px 8%;
+    background:rgba(245,239,230,0.95);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:10;
+}
+
+nav h1{
+    letter-spacing:2px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--brown);
+    margin-left:25px;
+    font-weight:500;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(40,25,18,0.6),rgba(40,25,18,0.6)),
+    url("https://cdn.yummy.co.id/content-images/images/20240429/7325be543992d901af40e1633a926e29.jpg?x-oss-process=image/format,webp");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:0 8%;
+    color:white;
+}
+
+.hero-text{
+    max-width:520px;
+}
+
+.hero-text h2{
+    font-size:48px;
+    line-height:1.2;
+}
+
+.hero-text p{
+    margin:20px 0;
+    line-height:1.7;
+}
+
+.hero-text a{
+    display:inline-block;
+    background:var(--cream);
+    color:var(--brown);
+    padding:12px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SECTION */
+section{
+    padding:100px 8%;
+}
+
+section h3{
+    font-size:32px;
+    margin-bottom:25px;
+}
+
+/* ABOUT */
+.about{
+    background:white;
+    border-radius:20px;
+    padding:50px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* MENU */
+.menu{
+    text-align:center;
+}
+
+.menu-list{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.menu-item{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    text-align:left;
+}
+
+.menu-item h4{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.menu-item p{
+    font-size:14px;
+    line-height:1.6;
+    color:#5c4033;
+}
+
+/* CONTACT */
+.contact{
+    background:white;
+    border-radius:20px;
+    padding:50px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* FOOTER */
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>BROWN BREW</h1>
+    <div>
+        <a href="#about">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Brew the Warmth</h2>
+        <p>
+            Brown Brew adalah coffee shop bernuansa coklat
+            yang menghadirkan kehangatan, ketenangan,
+            dan kenyamanan dalam setiap cangkir kopi.
+        </p>
+        <a href="#menu">Lihat Menu</a>
+    </div>
+</section>
+
+<section id="about">
+    <div class="about">
+        <h3>Tentang Brown Brew</h3>
+        <p>
+            Brown Brew mengusung konsep minimalis dan estetik
+            dengan warna earth tone. Tempat yang cocok untuk
+            nongkrong, nugas, atau sekadar menikmati kopi
+            dengan suasana yang nyaman dan hangat.
+        </p>
+    </div>
+</section>
+
+<section id="menu" class="menu">
+    <h3>Menu Unggulan</h3>
+
+    <div class="menu-list">
+        <div class="menu-item">
+            <h4>Brown Latte</h4>
+            <p>Kopi susu lembut dengan rasa creamy dan hangat, cocok untuk santai.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>Caramel Coffee</h4>
+            <p>Perpaduan espresso dan karamel manis dengan rasa seimbang.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>Espresso Brew</h4>
+            <p>Kopi hitam dengan rasa kuat dan aroma khas biji kopi pilihan.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>Matcha Latte</h4>
+            <p>Matcha creamy dengan rasa lembut dan menenangkan.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>Chicken Rice Bowl</h4>
+            <p>Nasi hangat dengan ayam crispy dan saus spesial favorit pelanggan.</p>
+        </div>
+        
+        <div class="menu-item">
+            <h4>Spaghetti Bolognese</h4>
+            <p>Pasta dengan saus daging sapi yang gurih dan kaya rasa.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>Mix Platter</h4>
+            <p>Kombinasi french fries, sosis, nugget, dan onion ring, cocok untuk sharing.</p>
+        </div>
+
+        <div class="menu-item">
+            <h4>Chicken Popcorn</h4>
+            <p>Potongan ayam crispy gurih yang praktis dinikmati sambil ngopi.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+        <h3>Kontak Kami</h3>
+        <p>
+            📍 Jl. Brew Street No. 15<br><br>
+            📞 0812-3456-7890
+<br><br>
+            📧 brownbrew@email.com
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Brown Brew Coffee Shop | Aryudhaa
+</footer>
+
+</body>
+</html>
